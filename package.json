@@ -1,0 +1,17 @@
+{
+  "name": "pc-mcp-server",
+  "version": "1.0.0",
+  "description": "Authenticated Streamable HTTP MCP server for full local PC access via ngrok",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "gen-creds": "node scripts/generate-credentials.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "zod": "^3.25.0"
+  }
+}
